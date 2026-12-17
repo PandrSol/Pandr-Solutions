@@ -23,8 +23,8 @@ const navGroups = [
   {
     title: 'Reach',
     links: [
-      { label: 'India', to: '/contact' },
       { label: 'United States', to: '/contact' },
+      { label: 'India', to: '/contact' },
       { label: 'United Arab Emirates', to: '/contact' },
     ],
   },
@@ -125,7 +125,7 @@ export default function Footer() {
           paddingTop: '1.75rem', flexWrap: 'wrap', gap: '1rem',
         }}>
           <span style={{ color: 'var(--muted)', fontSize: '0.85rem' }}>
-            © 2025 Pandr Solutions Pvt Ltd. Made in India.
+            © 2026 Pandr Solutions Pvt Ltd. Made in India.
           </span>
           <span style={{ color: 'var(--muted)', fontSize: '0.85rem' }}>
             All rights reserved.

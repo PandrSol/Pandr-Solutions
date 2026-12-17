@@ -120,8 +120,8 @@ export default function Services() {
               fontSize: 'clamp(1rem, 1.3vw, 1.15rem)', lineHeight: 1.7,
             }}
           >
-            Pandr Solutions is a four-discipline digital marketing studio based in India,
-            serving ambitious local businesses across India, the United States and the UAE.
+            Pandr Solutions is a four-discipline digital marketing studio based in Vizag, AP, India,
+            serving ambitious local businesses across the United States, India and the UAE.
             Below is a real, honest look at what we do, how we work, and who we do it for.
           </motion.p>
         </div>
@@ -146,8 +146,8 @@ export default function Services() {
               <p style={{ color: 'var(--muted-2)', lineHeight: 1.8, marginBottom: '1rem' }}>
                 Pandr Solutions started in 2023 with a simple thesis: local businesses deserve the
                 same quality of design and marketing that Silicon Valley startups take for granted.
-                We now work with restaurants in Omaha, tech companies in Dubai, and community
-                organizations in Nebraska, all from our studio in India.
+                We now work with restaurants in Omaha, community organizations in Nebraska, and
+                tech companies in Dubai, all from our studio in India.
               </p>
               <p style={{ color: 'var(--muted-2)', lineHeight: 1.8 }}>
                 We stay deliberately small. Every client works directly with the people executing

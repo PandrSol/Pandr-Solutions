@@ -12,7 +12,7 @@ const serviceOptions = ['Local SEO', 'Paid Ads', 'Social + AI Content', 'AI Vide
 const faqs = [
   {
     q: 'Where are you based, and do you work with clients outside India?',
-    a: 'Our studio is based in India (Andhra Pradesh). We actively work with businesses in the United States (Nebraska, and remote), the UAE (Dubai), and across India. Every meeting happens over Google Meet or WhatsApp, and every deliverable is shared in a channel you already use.',
+    a: 'Our studio is based in Vizag, AP, India. We actively work with businesses in the United States (Nebraska, and remote), across India, and in the UAE (Dubai). Every meeting happens over Google Meet or WhatsApp, and every deliverable is shared in a channel you already use.',
   },
   {
     q: 'How much does a typical engagement cost?',
@@ -39,7 +39,7 @@ const faqs = [
 export default function Contact() {
   useSEO({
     title: 'Contact — Pandr Solutions',
-    description: 'Tell us about your business. We reply to every message within one business day. Studio in India. Working with clients in India, the US, and the UAE.',
+    description: 'Tell us about your business. We reply to every message within one business day. Working with clients in the US, India, and the UAE.',
     path: '/contact',
   })
   const [form, setForm] = useState({
@@ -127,8 +127,8 @@ export default function Contact() {
 
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
                 {[
-                  { label: 'Studio', value: 'India (Andhra Pradesh)' },
-                  { label: 'Active in', value: 'India · United States · UAE' },
+                  { label: 'Studio', value: 'Vizag, AP, India' },
+                  { label: 'Active in', value: 'United States · India · UAE' },
                   { label: 'Response time', value: 'Within 1 business day' },
                   { label: 'Hours', value: 'Mon – Fri, IST + partner-local zones' },
                 ].map(item => (

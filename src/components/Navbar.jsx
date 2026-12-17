@@ -153,7 +153,7 @@ export default function Navbar() {
                 color: 'var(--lime)', fontWeight: 500, fontSize: '0.95rem',
               }}>pushpit@pandrsol.com</a>
               <p style={{ color: 'var(--muted)', fontSize: '0.85rem' }}>
-                Digital Marketing Studio · India
+                Digital Marketing Studio · US · India · UAE
               </p>
             </div>
           </nav>

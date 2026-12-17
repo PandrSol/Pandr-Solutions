@@ -34,7 +34,7 @@ const svg = `
 
   <!-- eyebrow -->
   <text x="72" y="130" class="eyebrow" fill="${LIME}" font-size="20">
-    Digital Marketing Studio · Vizag, India
+    Digital Marketing Studio · US · India · UAE
   </text>
 
   <!-- headline -->
@@ -50,7 +50,7 @@ const svg = `
     Local SEO. Paid ads. Social. Websites.
   </text>
   <text x="72" y="463" class="body" fill="#A1A1A1" font-size="26">
-    Serving the US, UAE and India.
+    Serving the US, India and the UAE.
   </text>
 
   <!-- brand mark -->

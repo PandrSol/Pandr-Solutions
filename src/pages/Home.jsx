@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import Aurora from '../components/Aurora'
 import TechOrb from '../components/TechOrb'
@@ -8,6 +7,7 @@ import RevealText from '../components/RevealText'
 import Counter from '../components/Counter'
 import DotField from '../components/DotField'
 import TiltCard from '../components/TiltCard'
+import ClientList from '../components/ClientList'
 import ServiceCard from '../components/ServiceCard'
 import ProcessStep from '../components/ProcessStep'
 import { useSEO } from '../hooks/useSEO'
@@ -47,7 +47,7 @@ const services = [
 ]
 
 const stats = [
-  { to: 3,   suffix: ' countries', label: 'India, USA, UAE',    accent: '' },
+  { to: 3,   suffix: ' countries', label: 'USA, India, UAE',    accent: '' },
   { to: 10,  suffix: '+',           label: 'Projects shipped',   accent: '' },
   { to: 24,  suffix: 'h',           label: 'Reply time',         accent: '' },
   { to: 100, suffix: '%',           label: 'Client retention',   accent: '' },
@@ -56,7 +56,7 @@ const stats = [
 export default function Home() {
   useSEO({
     title: 'Pandr Solutions — Digital Marketing Studio for Local Businesses',
-    description: 'A digital marketing studio in India, helping local businesses across India, the US and the UAE grow through Local SEO, paid ads, social media, AI-generated video, and websites that convert.',
+    description: 'A US-first digital marketing studio helping local businesses across the US, India and the UAE grow through Local SEO, paid ads, social media, AI-generated video, and websites that convert.',
     path: '/',
   })
   return (
@@ -86,7 +86,7 @@ export default function Home() {
               className="eyebrow"
               style={{ marginBottom: '1.75rem' }}
             >
-              Digital Marketing Studio · India
+              Digital Marketing Studio · US · India · UAE
             </motion.p>
 
             <motion.h1
@@ -118,8 +118,8 @@ export default function Home() {
                 marginBottom: '2.25rem',
               }}
             >
-              An India-based studio of marketers, designers and engineers helping local businesses
-              across India, the US, and the UAE show up online, get found, and win their neighborhoods.
+              A US-first studio of marketers, designers and engineers helping local businesses
+              across the US, India, and the UAE show up online, get found, and win their neighborhoods.
             </motion.p>
 
             <motion.div
@@ -360,66 +360,7 @@ export default function Home() {
         </DotField>
       </section>
 
-      {/* ===== FEATURED WORK ===== */}
-      <section className="section" style={{ background: 'var(--surface)' }}>
-        <div className="container">
-          <div style={{ marginBottom: '3rem' }}>
-            <p className="eyebrow" style={{ marginBottom: '1rem' }}>Recent work</p>
-            <RevealText
-              as="h2"
-              className="display"
-              style={{ fontSize: 'clamp(2rem, 5vw, 4rem)' }}
-            >
-              A few we're proud of.
-            </RevealText>
-          </div>
-
-          <div style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-            gap: '1.5rem',
-          }}>
-            {[
-              { flag: 'US', loc: 'Omaha, Nebraska', client: 'Maharaja Indian Cuisine', tag: 'Local SEO · Social', result: '+64% Google Business views' },
-              { flag: 'AE', loc: 'Dubai, UAE', client: 'Firefinch Technologies', tag: 'Brand · Web', result: 'Full brand + product site launch' },
-              { flag: 'US', loc: 'Nebraska, USA', client: 'Hindu Temple Nebraska', tag: 'Custom Software', result: 'Automated 100+ hrs of manual work' },
-            ].map(w => (
-              <TiltCard key={w.client} style={{
-                background: 'var(--surface-2)',
-                border: '1px solid var(--border)',
-                borderRadius: '18px',
-                overflow: 'hidden',
-              }}>
-                <Link to="/work" style={{
-                  display: 'block',
-                  padding: '2rem',
-                  position: 'relative',
-                  zIndex: 1,
-                }}>
-                  <div style={{
-                    display: 'flex', gap: '0.5rem', alignItems: 'center',
-                    color: 'var(--muted)', fontSize: '0.8rem', marginBottom: '2rem',
-                    letterSpacing: '0.1em', textTransform: 'uppercase',
-                  }}>
-                    <span>{w.flag}</span>
-                    <span>·</span>
-                    <span>{w.loc}</span>
-                  </div>
-                  <h3 className="display" style={{ fontSize: '1.65rem', marginBottom: '0.5rem' }}>
-                    {w.client}
-                  </h3>
-                  <p style={{ color: 'var(--lime)', fontSize: '0.85rem', marginBottom: '2.5rem' }}>
-                    {w.tag}
-                  </p>
-                  <p style={{ color: 'var(--muted-2)', fontSize: '0.95rem', lineHeight: 1.6 }}>
-                    {w.result}
-                  </p>
-                </Link>
-              </TiltCard>
-            ))}
-          </div>
-        </div>
-      </section>
+      <ClientList />
 
       {/* ===== TESTIMONIAL ===== */}
       <section className="section" style={{ padding: 'clamp(5rem, 10vw, 9rem) 0' }}>
@@ -442,7 +383,7 @@ export default function Home() {
             }}>B</div>
             <div style={{ textAlign: 'left' }}>
               <div style={{ fontWeight: 600, fontSize: '0.95rem' }}>Banudevi</div>
-              <div style={{ color: 'var(--muted)', fontSize: '0.85rem' }}>Owner, Maharaja Restaurant · Omaha, USA</div>
+              <div style={{ color: 'var(--muted)', fontSize: '0.85rem' }}>Co-owner, Maharaja Restaurant · Nebraska, USA</div>
             </div>
           </div>
         </div>
@@ -461,7 +402,7 @@ export default function Home() {
               marginBottom: '3rem',
             }}
           >
-            Built in India. Trusted by businesses in three countries.
+            US first. Trusted by businesses in three countries.
           </RevealText>
 
           <div style={{
@@ -470,8 +411,8 @@ export default function Home() {
             gap: '1.5rem',
           }}>
             {[
-              { region: 'India', city: 'Home Base', note: 'The studio, the team, and where every project starts. Based in Andhra Pradesh.' },
               { region: 'United States', city: 'Omaha, Nebraska', note: 'Restaurants, temples, and community organizations.' },
+              { region: 'India', city: 'Home Base', note: 'The studio, the team, and where every project starts. Based in Vizag, AP, India.' },
               { region: 'United Arab Emirates', city: 'Dubai', note: 'Technology companies and B2B brand work.' },
             ].map(r => (
               <TiltCard key={r.region} style={{
